@@ -1,0 +1,70 @@
+{
+  "name": "dtchannel-final-200k",
+  "version": "1.0.0",
+  "client": {
+    "organization": "Org1",
+    "connection": {
+      "timeout": {
+        "peer": {
+          "endorser": "120000"
+        },
+        "orderer": "120000"
+      }
+    }
+  },
+  "organizations": {
+    "Org1": {
+      "mspid": "Org1MSP",
+      "peers": [
+        "peer0.org1.example.com"
+      ]
+    }
+  },
+  "peers": {
+    "peer0.org1.example.com": {
+      "url": "grpcs://localhost:7051",
+      "tlsCACerts": {
+        "path": "crypto/org1/peer0-tls-ca.crt"
+      },
+      "grpcOptions": {
+        "ssl-target-name-override": "peer0.org1.example.com",
+        "hostnameOverride": "peer0.org1.example.com",
+        "grpc.keepalive_time_ms": 120000,
+        "grpc.keepalive_timeout_ms": 20000,
+        "grpc.max_send_message_length": 134217728,
+        "grpc.max_receive_message_length": 134217728
+      }
+    }
+  },
+  "orderers": {
+    "orderer1.example.com": {
+      "url": "grpcs://localhost:7050",
+      "tlsCACerts": {
+        "path": "crypto/orderer/orderer1-tls-ca.crt"
+      },
+      "grpcOptions": {
+        "ssl-target-name-override": "orderer1.example.com",
+        "hostnameOverride": "orderer1.example.com",
+        "grpc.keepalive_time_ms": 120000,
+        "grpc.keepalive_timeout_ms": 20000,
+        "grpc.max_send_message_length": 134217728,
+        "grpc.max_receive_message_length": 134217728
+      }
+    }
+  },
+  "channels": {
+    "dtchannel": {
+      "orderers": [
+        "orderer1.example.com"
+      ],
+      "peers": {
+        "peer0.org1.example.com": {
+          "endorsingPeer": true,
+          "chaincodeQuery": true,
+          "ledgerQuery": true,
+          "eventSource": true
+        }
+      }
+    }
+  }
+}

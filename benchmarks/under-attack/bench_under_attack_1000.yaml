@@ -1,0 +1,18 @@
+test:
+  name: fabric_under_attack_1000
+  description: Under attack load 1k
+  workers:
+    type: local
+    number: 10
+  rounds:
+    - label: create_1000
+      txNumber: 1000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 200
+      workload:
+        module: workload.js
+        arguments:
+          contractId: decision-contract
+          function: Invoke

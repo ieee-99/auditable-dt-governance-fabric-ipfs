@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "succ": 49998,
+    "fail": 0,
+    "send_rate_tps": 791.8,
+    "max_latency_s": 4.19,
+    "min_latency_s": 0.18,
+    "avg_latency_s": 2.67,
+    "throughput_tps": 785.6
+  },
+  "under_attack_tcp": {
+    "succ": 49998,
+    "fail": 0,
+    "send_rate_tps": 778.4,
+    "max_latency_s": 4.97,
+    "min_latency_s": 0.18,
+    "avg_latency_s": 3.02,
+    "throughput_tps": 774.7
+  },
+  "under_attack_udp": {
+    "succ": 49998,
+    "fail": 0,
+    "send_rate_tps": 786.3,
+    "max_latency_s": 5.11,
+    "min_latency_s": 0.16,
+    "avg_latency_s": 2.52,
+    "throughput_tps": 780.3
+  },
+  "after_attack": {
+    "succ": 49998,
+    "fail": 0,
+    "send_rate_tps": 771.5,
+    "max_latency_s": 5.19,
+    "min_latency_s": 0.17,
+    "avg_latency_s": 3.1,
+    "throughput_tps": 764.6
+  }
+}

@@ -1,0 +1,4 @@
+85:  BatchTimeout: 500ms
+87:    MaxMessageCount: 10000
+88:    AbsoluteMaxBytes: 128 MB
+89:    PreferredMaxBytes: 128 MB

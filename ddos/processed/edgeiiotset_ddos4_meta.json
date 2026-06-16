@@ -1,0 +1,19 @@
+{
+  "source": "<EXTERNAL_DATASET>/DNN-EdgeIIoT-dataset.csv",
+  "rows_seen": 2219201,
+  "rows_kept": 1953620,
+  "train_counts": {
+    "Normal": 1292554,
+    "DDoS_HTTP": 39898,
+    "DDoS_TCP": 39959,
+    "DDoS_UDP": 97088,
+    "DDoS_ICMP": 93452
+  },
+  "test_counts": {
+    "Normal": 323089,
+    "DDoS_HTTP": 10013,
+    "DDoS_TCP": 10103,
+    "DDoS_UDP": 24480,
+    "DDoS_ICMP": 22984
+  }
+}

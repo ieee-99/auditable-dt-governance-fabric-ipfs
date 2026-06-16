@@ -1,0 +1,155 @@
+caliper-workspace/benchconfig-50k-w5.yaml:3:  description: Decision chaincode 50k tx 4 workers
+caliper-workspace/benchconfig-50k-w5.yaml:4:  workers:
+caliper-workspace/benchconfig-50k-w5.yaml:7:    - label: 50k-500tps
+caliper-workspace/benchconfig-50k-w5.yaml:9:      rateControl:
+caliper-workspace/benchconfig-50k-w5.yaml:12:          tps: 500
+caliper-workspace/benchconfig-50k-w5.yaml:14:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w5.yaml:16:          contractId: decision
+caliper-workspace/benchconfig-50k-w5.yaml:17:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w5.yaml:19:    - label: 50k-1000tps
+caliper-workspace/benchconfig-50k-w5.yaml:21:      rateControl:
+caliper-workspace/benchconfig-50k-w5.yaml:24:          tps: 1000
+caliper-workspace/benchconfig-50k-w5.yaml:26:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w5.yaml:28:          contractId: decision
+caliper-workspace/benchconfig-50k-w5.yaml:29:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w5.yaml:31:    - label: 50k-2000tps
+caliper-workspace/benchconfig-50k-w5.yaml:33:      rateControl:
+caliper-workspace/benchconfig-50k-w5.yaml:36:          tps: 2000
+caliper-workspace/benchconfig-50k-w5.yaml:38:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w5.yaml:40:          contractId: decision
+caliper-workspace/benchconfig-50k-w5.yaml:41:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w5.yaml:43:    - label: 50k-3000tps
+caliper-workspace/benchconfig-50k-w5.yaml:45:      rateControl:
+caliper-workspace/benchconfig-50k-w5.yaml:48:          tps: 3000
+caliper-workspace/benchconfig-50k-w5.yaml:50:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w5.yaml:52:          contractId: decision
+caliper-workspace/benchconfig-50k-w5.yaml:53:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w4.yaml:3:  description: Decision chaincode 50k tx 4 workers
+caliper-workspace/benchconfig-50k-w4.yaml:4:  workers:
+caliper-workspace/benchconfig-50k-w4.yaml:7:    - label: 50k-500tps
+caliper-workspace/benchconfig-50k-w4.yaml:9:      rateControl:
+caliper-workspace/benchconfig-50k-w4.yaml:12:          tps: 500
+caliper-workspace/benchconfig-50k-w4.yaml:14:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w4.yaml:16:          contractId: decision
+caliper-workspace/benchconfig-50k-w4.yaml:17:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w4.yaml:19:    - label: 50k-1000tps
+caliper-workspace/benchconfig-50k-w4.yaml:21:      rateControl:
+caliper-workspace/benchconfig-50k-w4.yaml:24:          tps: 1000
+caliper-workspace/benchconfig-50k-w4.yaml:26:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w4.yaml:28:          contractId: decision
+caliper-workspace/benchconfig-50k-w4.yaml:29:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w4.yaml:31:    - label: 50k-2000tps
+caliper-workspace/benchconfig-50k-w4.yaml:33:      rateControl:
+caliper-workspace/benchconfig-50k-w4.yaml:36:          tps: 2000
+caliper-workspace/benchconfig-50k-w4.yaml:38:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w4.yaml:40:          contractId: decision
+caliper-workspace/benchconfig-50k-w4.yaml:41:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w4.yaml:43:    - label: 50k-3000tps
+caliper-workspace/benchconfig-50k-w4.yaml:45:      rateControl:
+caliper-workspace/benchconfig-50k-w4.yaml:48:          tps: 3000
+caliper-workspace/benchconfig-50k-w4.yaml:50:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w4.yaml:52:          contractId: decision
+caliper-workspace/benchconfig-50k-w4.yaml:53:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w8.yaml:3:  description: Decision chaincode 50k tx 8 workers
+caliper-workspace/benchconfig-50k-w8.yaml:4:  workers:
+caliper-workspace/benchconfig-50k-w8.yaml:7:    - label: 50k-500tps
+caliper-workspace/benchconfig-50k-w8.yaml:9:      rateControl:
+caliper-workspace/benchconfig-50k-w8.yaml:12:          tps: 500
+caliper-workspace/benchconfig-50k-w8.yaml:14:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w8.yaml:16:          contractId: decision
+caliper-workspace/benchconfig-50k-w8.yaml:17:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w8.yaml:19:    - label: 50k-1000tps
+caliper-workspace/benchconfig-50k-w8.yaml:21:      rateControl:
+caliper-workspace/benchconfig-50k-w8.yaml:24:          tps: 1000
+caliper-workspace/benchconfig-50k-w8.yaml:26:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w8.yaml:28:          contractId: decision
+caliper-workspace/benchconfig-50k-w8.yaml:29:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w8.yaml:31:    - label: 50k-2000tps
+caliper-workspace/benchconfig-50k-w8.yaml:33:      rateControl:
+caliper-workspace/benchconfig-50k-w8.yaml:36:          tps: 2000
+caliper-workspace/benchconfig-50k-w8.yaml:38:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w8.yaml:40:          contractId: decision
+caliper-workspace/benchconfig-50k-w8.yaml:41:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w8.yaml:43:    - label: 50k-3000tps
+caliper-workspace/benchconfig-50k-w8.yaml:45:      rateControl:
+caliper-workspace/benchconfig-50k-w8.yaml:48:          tps: 3000
+caliper-workspace/benchconfig-50k-w8.yaml:50:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w8.yaml:52:          contractId: decision
+caliper-workspace/benchconfig-50k-w8.yaml:53:          contractFunction: SubmitDecision
+caliper-workspace/workloads/dtccQueryDecision.js:10:    this.contractId = roundArguments.contractId || 'dtcc';
+caliper-workspace/workloads/dtccQueryDecision.js:24:      contractId: this.contractId,
+caliper-workspace/workloads/dtccQueryDecision.js:25:      contractFunction: 'QueryDecision',
+caliper-workspace/workloads/submitDecision.js:5:class SubmitDecisionWorkload extends WorkloadModuleBase {
+caliper-workspace/workloads/submitDecision.js:15:      contractId: this.roundArguments.contractId,
+caliper-workspace/workloads/submitDecision.js:16:      contractFunction: 'SubmitDecision',
+caliper-workspace/workloads/submitDecision.js:35:  return new SubmitDecisionWorkload();
+caliper-workspace/workloads/queryAll.js:12:      contractId: this.roundArguments.contractId,
+caliper-workspace/workloads/queryAll.js:13:      contractFunction: 'QueryAllDecisions',
+caliper-workspace/workloads/dtcc_submit_3org.js:9:    this.contractId = this.roundArguments.contractId || 'dtcc';
+caliper-workspace/workloads/dtcc_submit_3org.js:30:      contractId: this.contractId,
+caliper-workspace/workloads/dtcc_submit_3org.js:31:      contractFunction: 'SubmitDecision',
+caliper-workspace/workloads/submitDecisionMultiOrg.js:4:class SubmitDecisionMultiOrg extends WorkloadModuleBase {
+caliper-workspace/workloads/submitDecisionMultiOrg.js:10:    this.contractId = roundArguments.contractId;
+caliper-workspace/workloads/submitDecisionMultiOrg.js:11:    this.contractFunction = roundArguments.contractFunction || 'SubmitDecision';
+caliper-workspace/workloads/submitDecisionMultiOrg.js:19:      contractId: this.contractId,
+caliper-workspace/workloads/submitDecisionMultiOrg.js:20:      contractFunction: this.contractFunction,
+caliper-workspace/workloads/submitDecisionMultiOrg.js:29:module.exports.createWorkloadModule = () => new SubmitDecisionMultiOrg();
+caliper-workspace/workloads/queryAllMultiOrg.js:14:    this.contractId = roundArguments.contractId;
+caliper-workspace/workloads/queryAllMultiOrg.js:15:    this.contractFunction = roundArguments.contractFunction || 'queryAll';
+caliper-workspace/workloads/queryAllMultiOrg.js:22:      contractId: this.contractId,
+caliper-workspace/workloads/queryAllMultiOrg.js:23:      contractFunction: this.contractFunction,
+caliper-workspace/workloads/dtccSubmit.js:15:    this.contractId = roundArguments.contractId || 'dtcc';
+caliper-workspace/workloads/dtccSubmit.js:35:      contractId: this.contractId,
+caliper-workspace/workloads/dtccSubmit.js:36:      contractFunction: 'SubmitDecision',
+caliper-workspace/benchconfig-50k-w20.yaml:2:  description: Decision chaincode benchmark 50k transactions 6 workers
+caliper-workspace/benchconfig-50k-w20.yaml:5:  - label: 50k-500tps
+caliper-workspace/benchconfig-50k-w20.yaml:6:    rateControl:
+caliper-workspace/benchconfig-50k-w20.yaml:8:        tps: 500
+caliper-workspace/benchconfig-50k-w20.yaml:14:        contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w20.yaml:15:        contractId: decision
+caliper-workspace/benchconfig-50k-w20.yaml:17:      module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w20.yaml:18:  - label: 50k-1000tps
+caliper-workspace/benchconfig-50k-w20.yaml:19:    rateControl:
+caliper-workspace/benchconfig-50k-w20.yaml:21:        tps: 1000
+caliper-workspace/benchconfig-50k-w20.yaml:27:        contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w20.yaml:28:        contractId: decision
+caliper-workspace/benchconfig-50k-w20.yaml:30:      module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w20.yaml:31:  - label: 50k-2000tps
+caliper-workspace/benchconfig-50k-w20.yaml:32:    rateControl:
+caliper-workspace/benchconfig-50k-w20.yaml:34:        tps: 2000
+caliper-workspace/benchconfig-50k-w20.yaml:40:        contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w20.yaml:41:        contractId: decision
+caliper-workspace/benchconfig-50k-w20.yaml:43:      module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w20.yaml:44:  - label: 50k-3000tps
+caliper-workspace/benchconfig-50k-w20.yaml:45:    rateControl:
+caliper-workspace/benchconfig-50k-w20.yaml:47:        tps: 3000
+caliper-workspace/benchconfig-50k-w20.yaml:53:        contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w20.yaml:54:        contractId: decision
+caliper-workspace/benchconfig-50k-w20.yaml:56:      module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w20.yaml:57:  workers:
+caliper-workspace/benchconfig-50k-w6.yaml:3:  description: Decision chaincode benchmark 50k transactions 6 workers
+caliper-workspace/benchconfig-50k-w6.yaml:4:  workers:
+caliper-workspace/benchconfig-50k-w6.yaml:7:    - label: 50k-500tps
+caliper-workspace/benchconfig-50k-w6.yaml:9:      rateControl:
+caliper-workspace/benchconfig-50k-w6.yaml:12:          tps: 500
+caliper-workspace/benchconfig-50k-w6.yaml:14:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w6.yaml:16:          contractId: decision
+caliper-workspace/benchconfig-50k-w6.yaml:17:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w6.yaml:20:    - label: 50k-1000tps
+caliper-workspace/benchconfig-50k-w6.yaml:22:      rateControl:
+caliper-workspace/benchconfig-50k-w6.yaml:25:          tps: 1000
+caliper-workspace/benchconfig-50k-w6.yaml:27:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w6.yaml:29:          contractId: decision
+caliper-workspace/benchconfig-50k-w6.yaml:30:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w6.yaml:33:    - label: 50k-2000tps
+caliper-workspace/benchconfig-50k-w6.yaml:35:      rateControl:
+caliper-workspace/benchconfig-50k-w6.yaml:38:          tps: 2000
+caliper-workspace/benchconfig-50k-w6.yaml:40:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w6.yaml:42:          contractId: decision
+caliper-workspace/benchconfig-50k-w6.yaml:43:          contractFunction: SubmitDecision
+caliper-workspace/benchconfig-50k-w6.yaml:46:    - label: 50k-3000tps
+caliper-workspace/benchconfig-50k-w6.yaml:48:      rateControl:
+caliper-workspace/benchconfig-50k-w6.yaml:51:          tps: 3000
+caliper-workspace/benchconfig-50k-w6.yaml:53:        module: workloads/submitDecisionMultiOrg.js
+caliper-workspace/benchconfig-50k-w6.yaml:55:          contractId: decision
+caliper-workspace/benchconfig-50k-w6.yaml:56:          contractFunction: SubmitDecision

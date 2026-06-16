@@ -1,0 +1,11 @@
+{"phase":"recovery","timestamp":1771806074,"nodes":[
+{"vm":"vm-ipfs-1","ip":"<PRIVATE_IP>","bandwidth":{"totalin:": "1.5", "totalout:": "723", "ratein:": "217", "rateout:": "282"}}
+,
+{"vm":"vm-ipfs-2","ip":"<PRIVATE_IP>","bandwidth":{"totalin:": "9.9", "totalout:": "4.2", "ratein:": "63", "rateout:": "0"}}
+,
+{"vm":"vm-ipfs-3","ip":"<PRIVATE_IP>","bandwidth":{"totalin:": "6.5", "totalout:": "1.7", "ratein:": "13", "rateout:": "0"}}
+,
+{"vm":"vm-ipfs-4","ip":"<PRIVATE_IP>","bandwidth":{"totalin:": "1.5", "totalout:": "746", "ratein:": "59", "rateout:": "2.4"}}
+,
+{"vm":"vm-ipfs-5","ip":"<PRIVATE_IP>","bandwidth":{"totalin:": "1.7", "totalout:": "770", "ratein:": "0", "rateout:": "0"}}
+]}

@@ -1,0 +1,11 @@
+{"phase":"under_attack_udp_end","timestamp":1771806023,"nodes":[
+{"vm":"vm-ipfs-1","ip":"<PRIVATE_IP>","bandwidth":{"totalin:": "1.5", "totalout:": "723", "ratein:": "5", "rateout:": "5"}}
+,
+{"vm":"vm-ipfs-2","ip":"<PRIVATE_IP>","bandwidth":{"totalin:": "9.9", "totalout:": "4.2", "ratein:": "1", "rateout:": "0"}}
+,
+{"vm":"vm-ipfs-3","ip":"<PRIVATE_IP>","bandwidth":{"totalin:": "6.5", "totalout:": "1.7", "ratein:": "9", "rateout:": "0"}}
+,
+{"vm":"vm-ipfs-4","ip":"<PRIVATE_IP>","bandwidth":{"totalin:": "1.5", "totalout:": "746", "ratein:": "35", "rateout:": "0"}}
+,
+{"vm":"vm-ipfs-5","ip":"<PRIVATE_IP>","bandwidth":{"totalin:": "1.7", "totalout:": "770", "ratein:": "0", "rateout:": "0"}}
+]}

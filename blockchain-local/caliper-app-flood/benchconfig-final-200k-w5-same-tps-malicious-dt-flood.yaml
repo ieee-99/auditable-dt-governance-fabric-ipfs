@@ -1,0 +1,61 @@
+test:
+  name: final-200k-w5-same-tps-malicious-dt-decision-flood
+  description: Final single Caliper benchmark for malicious DT decision flooding with 200000 transactions, 5 workers, and the same target TPS as the main Fabric benchmark
+  workers:
+    number: 5
+  rounds:
+    - label: malicious-dt-decision-flood-500tps
+      txNumber: 50000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 500
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_FINAL_200K_W5_SAMETPS_MAL_FLOOD_500_20260509-122639
+          dtId: DT_MALICIOUS_FLOODER
+
+    - label: malicious-dt-decision-flood-1000tps
+      txNumber: 50000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 1000
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_FINAL_200K_W5_SAMETPS_MAL_FLOOD_1000_20260509-122639
+          dtId: DT_MALICIOUS_FLOODER
+
+    - label: malicious-dt-decision-flood-2000tps
+      txNumber: 50000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 2000
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_FINAL_200K_W5_SAMETPS_MAL_FLOOD_2000_20260509-122639
+          dtId: DT_MALICIOUS_FLOODER
+
+    - label: malicious-dt-decision-flood-3000tps
+      txNumber: 50000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 3000
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_FINAL_200K_W5_SAMETPS_MAL_FLOOD_3000_20260509-122639
+          dtId: DT_MALICIOUS_FLOODER

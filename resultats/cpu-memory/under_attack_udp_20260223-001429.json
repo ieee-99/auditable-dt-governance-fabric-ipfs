@@ -1,0 +1,13 @@
+{"phase":"under_attack_udp","timestamp":1771805669,"vms":[
+{"vm":"vm-peer0-org1","ip":"<PRIVATE_IP>","stats":{"container":"dev-peer0.org1.example.com-decision-contract_1.0-b0d7845ff1afdc2c0c9c50b4f06cc33a36342efaa36c75cb654928a2d8dc4038","cpu":"0.00%","mem_usage":"6.543MiB / 2GiB","mem_perc":"0.32%"}}
+,
+{"vm":"vm-peer0-org2","ip":"<PRIVATE_IP>","stats":{"container":"dev-peer0.org2.example.com-decision-contract_1.0-c6a4b60d671132970f5ca6c8e21d16928a6a79ecac9acf28201fe2f426aaa2c4","cpu":"0.00%","mem_usage":"6.125MiB / 2GiB","mem_perc":"0.30%"}}
+,
+{"vm":"vm-peer0-org3","ip":"<PRIVATE_IP>","stats":{"container":"dev-peer0.org3.example.com-decision-contract_1.0-c6a4b60d671132970f5ca6c8e21d16928a6a79ecac9acf28201fe2f426aaa2c4","cpu":"0.00%","mem_usage":"6.363MiB / 2GiB","mem_perc":"0.31%"}}
+,
+{"vm":"vm-orderer1","ip":"<PRIVATE_IP>","stats":{"container":"orderer1.example.com","cpu":"0.76%","mem_usage":"12.96GiB / 29.37GiB","mem_perc":"44.14%"}}
+,
+{"vm":"vm-orderer2","ip":"<PRIVATE_IP>","stats":{"container":"orderer2.example.com","cpu":"0.68%","mem_usage":"485MiB / 29.37GiB","mem_perc":"1.61%"}}
+,
+{"vm":"vm-orderer3","ip":"<PRIVATE_IP>","stats":{"container":"orderer3.example.com","cpu":"0.71%","mem_usage":"471.5MiB / 29.37GiB","mem_perc":"1.57%"}}
+]}

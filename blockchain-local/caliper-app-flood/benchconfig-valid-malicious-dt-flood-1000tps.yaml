@@ -1,0 +1,19 @@
+test:
+  name: valid-malicious-dt-flood-1000tps
+  description: Valid application-layer malicious DT decision flooding at 1000 TPS
+  workers:
+    number: 4
+  rounds:
+    - label: malicious-dt-decision-flood-1000tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 1000
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_VALID_MAL_FLOOD_1000_20260509-083129
+          dtId: DT_MALICIOUS_FLOODER

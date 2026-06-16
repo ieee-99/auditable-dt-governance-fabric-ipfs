@@ -1,0 +1,229 @@
+test:
+  name: app-layer-decision-flooding-highrate
+  description: High-rate local application-layer decision flooding benchmark with target send rates of 250, 500, 750, and 1000 TPS
+  workers:
+    number: 10
+  rounds:
+    - label: baseline-normal-decisions-250tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 250
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_BASE_250
+          dtId: DT_BASELINE_NORMAL
+
+    - label: unique-decision-flood-250tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 250
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_UNIQUE_250
+          dtId: DT_MALICIOUS_UNIQUE
+
+    - label: duplicate-decision-flood-250tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 250
+      workload:
+        module: workloads/appFloodDecisionDuplicate.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          dtId: DT_MALICIOUS_DUPLICATE
+          fixedDecisionId: DT_HR_DUPLICATE_FIXED_250
+
+    - label: post-flood-normal-decisions-250tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 250
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_POST_250
+          dtId: DT_POST_FLOOD_NORMAL
+
+    - label: baseline-normal-decisions-500tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 500
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_BASE_500
+          dtId: DT_BASELINE_NORMAL
+
+    - label: unique-decision-flood-500tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 500
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_UNIQUE_500
+          dtId: DT_MALICIOUS_UNIQUE
+
+    - label: duplicate-decision-flood-500tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 500
+      workload:
+        module: workloads/appFloodDecisionDuplicate.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          dtId: DT_MALICIOUS_DUPLICATE
+          fixedDecisionId: DT_HR_DUPLICATE_FIXED_500
+
+    - label: post-flood-normal-decisions-500tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 500
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_POST_500
+          dtId: DT_POST_FLOOD_NORMAL
+
+    - label: baseline-normal-decisions-750tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 750
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_BASE_750
+          dtId: DT_BASELINE_NORMAL
+
+    - label: unique-decision-flood-750tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 750
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_UNIQUE_750
+          dtId: DT_MALICIOUS_UNIQUE
+
+    - label: duplicate-decision-flood-750tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 750
+      workload:
+        module: workloads/appFloodDecisionDuplicate.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          dtId: DT_MALICIOUS_DUPLICATE
+          fixedDecisionId: DT_HR_DUPLICATE_FIXED_750
+
+    - label: post-flood-normal-decisions-750tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 750
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_POST_750
+          dtId: DT_POST_FLOOD_NORMAL
+
+    - label: baseline-normal-decisions-1000tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 1000
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_BASE_1000
+          dtId: DT_BASELINE_NORMAL
+
+    - label: unique-decision-flood-1000tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 1000
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_UNIQUE_1000
+          dtId: DT_MALICIOUS_UNIQUE
+
+    - label: duplicate-decision-flood-1000tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 1000
+      workload:
+        module: workloads/appFloodDecisionDuplicate.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          dtId: DT_MALICIOUS_DUPLICATE
+          fixedDecisionId: DT_HR_DUPLICATE_FIXED_1000
+
+    - label: post-flood-normal-decisions-1000tps
+      txNumber: 10000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 1000
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_HR_POST_1000
+          dtId: DT_POST_FLOOD_NORMAL

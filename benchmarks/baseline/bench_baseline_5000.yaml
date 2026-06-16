@@ -1,0 +1,18 @@
+test:
+  name: fabric_baseline_5000
+  description: Baseline load 5k
+  workers:
+    type: local
+    number: 10
+  rounds:
+    - label: create_5000
+      txNumber: 5000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 200
+      workload:
+        module: workload.js
+        arguments:
+          contractId: decision-contract
+          function: Invoke

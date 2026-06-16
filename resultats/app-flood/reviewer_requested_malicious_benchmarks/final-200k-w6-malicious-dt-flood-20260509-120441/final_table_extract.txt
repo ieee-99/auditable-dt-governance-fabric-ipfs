@@ -1,0 +1,26 @@
+2026.05.09-12:14:53.356[32m info [39m [caliper] [report-builder] 	### All test results ###
+2026.05.09-12:14:53.357[32m info [39m [caliper] [report-builder] 	
++-------------------------------------+-------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name                                | Succ  | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|-------------------------------------|-------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| malicious-dt-decision-flood-250tps  | 49998 | 0    | 250.0           | 3.24            | 0.22            | 0.61            | 249.7            |
+|-------------------------------------|-------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| malicious-dt-decision-flood-500tps  | 49998 | 0    | 419.1           | 8.83            | 0.29            | 3.08            | 418.1            |
+|-------------------------------------|-------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| malicious-dt-decision-flood-750tps  | 49998 | 0    | 415.8           | 13.49           | 0.22            | 4.16            | 414.9            |
+|-------------------------------------|-------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| malicious-dt-decision-flood-1000tps | 49998 | 0    | 407.6           | 10.52           | 0.15            | 3.58            | 407.1            |
++-------------------------------------+-------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.05.09-12:14:53.382[32m info [39m [caliper] [report-builder] 	Generated report with path <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/report.html
+2026.05.09-12:14:53.382[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.05.09-12:14:53.382[32m info [39m [caliper] [worker-orchestrator] 	Sending exit message to connected workers
+2026.05.09-12:14:53.383[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is exiting
+2026.05.09-12:14:53.383[32m info [39m [caliper] [round-orchestrator] 	Benchmark finished in 603.867 seconds. Total rounds: 4. Successful rounds: 4. Failed rounds: 0.
+2026.05.09-12:14:53.383[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is exiting
+2026.05.09-12:14:53.383[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is exiting
+2026.05.09-12:14:53.383[32m info [39m [caliper] [worker-message-handler] 	Worker#5 is exiting
+2026.05.09-12:14:53.383[32m info [39m [caliper] [worker-message-handler] 	Worker#4 is exiting
+2026.05.09-12:14:53.384[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is exiting
+2026.05.09-12:14:53.384[32m info [39m [caliper] [caliper-engine] 	Skipping end command due to benchmark flow conditioning
+2026.05.09-12:14:53.384[32m info [39m [caliper] [cli-launch-manager] 	Benchmark successfully finished

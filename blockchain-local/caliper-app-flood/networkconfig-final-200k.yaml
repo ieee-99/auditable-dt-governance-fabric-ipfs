@@ -1,0 +1,23 @@
+name: Fabric
+version: "2.0.0"
+
+caliper:
+  blockchain: fabric
+
+channels:
+  - channelName: dtchannel
+    contracts:
+      - id: decision
+
+organizations:
+  - mspid: Org1MSP
+    identities:
+      certificates:
+        - name: AdminOrg1A
+          clientPrivateKey:
+            path: crypto/org1/admin-key.pem
+          clientSignedCert:
+            path: crypto/org1/admin-cert.pem
+    connectionProfile:
+      path: connection-org1-final-200k.json
+      discover: false

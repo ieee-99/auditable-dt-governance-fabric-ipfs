@@ -1,0 +1,54 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Git / IDE
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+vendor/
+.npm/
+.nvm/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+*.swp
+
+# Archives and snapshots
+*.tgz
+*.tar.gz
+*.zip
+*.xz
+_snapshots/
+dist/
+vms/
+
+# Large generated datasets
+*.csv
+ddos/processed/*.csv
+
+# Hyperledger Fabric generated crypto material
+crypto-config/
+channel-artifacts/
+organizations/
+system-genesis-block/
+*.block
+*.tx
+*.key
+*.pem
+*.crt
+*_sk
+
+# Local secrets and machine-specific files
+.env
+*.env
+*.secret
+*.token
+id_rsa
+id_ed25519
+*.pub

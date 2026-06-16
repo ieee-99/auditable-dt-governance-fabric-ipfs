@@ -1,0 +1,19 @@
+test:
+  name: single-tx-diagnostic
+  description: One transaction diagnostic after syncing Caliper crypto
+  workers:
+    number: 1
+  rounds:
+    - label: single-submitdecision
+      txNumber: 1
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 1
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_SINGLE_DIAG_20260509-120208
+          dtId: DT_CALIPER_DIAGNOSTIC

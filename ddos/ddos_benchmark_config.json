@@ -1,0 +1,38 @@
+{
+  "targets": {
+    "fabric": [
+      {"name": "peer0.org1.example.com", "ip": "localhost", "port": 7051},
+      {"name": "peer1.org1.example.com", "ip": "localhost", "port": 8051},
+      {"name": "orderer.example.com", "ip": "localhost", "port": 7050}
+    ],
+    "ipfs": [
+      {"name": "ipfs_daemon", "ip": "localhost", "port": 5001}
+    ],
+    "digital_twins": [
+      {"name": "aas_server", "ip": "localhost", "port": 8090}
+    ],
+    "services": [
+      {"name": "fabric_ca", "ip": "localhost", "port": 7054}
+    ]
+  },
+  "attack_scenarios": [
+    {
+      "name": "low_intensity",
+      "duration": 30,
+      "intensity": 10,
+      "targets": ["fabric", "ipfs", "digital_twins"]
+    },
+    {
+      "name": "medium_intensity", 
+      "duration": 60,
+      "intensity": 50,
+      "targets": ["fabric", "digital_twins"]
+    },
+    {
+      "name": "high_intensity",
+      "duration": 120,
+      "intensity": 100,
+      "targets": ["fabric", "ipfs", "digital_twins", "services"]
+    }
+  ]
+}

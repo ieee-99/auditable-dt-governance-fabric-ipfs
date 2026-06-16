@@ -1,0 +1,58 @@
+test:
+  description: Decision chaincode benchmark 50k transactions 6 workers
+  name: dt-benchmark-50k-w6
+  rounds:
+  - label: 50k-500tps
+    rateControl:
+      opts:
+        tps: 500
+      type: fixed-rate
+    txNumber: 50000
+    workload:
+      arguments:
+        assetPrefix: DEC50K
+        contractFunction: SubmitDecision
+        contractId: decision
+        fixedPayloadSize: 256
+      module: workloads/submitDecisionMultiOrg.js
+  - label: 50k-1000tps
+    rateControl:
+      opts:
+        tps: 1000
+      type: fixed-rate
+    txNumber: 50000
+    workload:
+      arguments:
+        assetPrefix: DEC50K
+        contractFunction: SubmitDecision
+        contractId: decision
+        fixedPayloadSize: 256
+      module: workloads/submitDecisionMultiOrg.js
+  - label: 50k-2000tps
+    rateControl:
+      opts:
+        tps: 2000
+      type: fixed-rate
+    txNumber: 50000
+    workload:
+      arguments:
+        assetPrefix: DEC50K
+        contractFunction: SubmitDecision
+        contractId: decision
+        fixedPayloadSize: 256
+      module: workloads/submitDecisionMultiOrg.js
+  - label: 50k-3000tps
+    rateControl:
+      opts:
+        tps: 3000
+      type: fixed-rate
+    txNumber: 50000
+    workload:
+      arguments:
+        assetPrefix: DEC50K
+        contractFunction: SubmitDecision
+        contractId: decision
+        fixedPayloadSize: 256
+      module: workloads/submitDecisionMultiOrg.js
+  workers:
+    number: 20

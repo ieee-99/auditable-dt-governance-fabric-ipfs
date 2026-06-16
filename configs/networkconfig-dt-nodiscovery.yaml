@@ -1,0 +1,57 @@
+name: dt-fabric-3org
+version: "2.0.0"
+caliper:
+  blockchain: fabric
+channels:
+  - channelName: dtchannel
+    contracts:
+      - id: decision
+organizations:
+  - mspid: Org1MSP
+    identities:
+      certificates:
+        - name: AdminOrg1A
+          clientPrivateKey:
+            path: crypto/org1/admin-key.pem
+          clientSignedCert:
+            path: crypto/org1/admin-cert.pem
+        - name: AdminOrg1B
+          clientPrivateKey:
+            path: crypto/org1/admin-key.pem
+          clientSignedCert:
+            path: crypto/org1/admin-cert.pem
+    connectionProfile:
+      path: connection-org1.json
+      discover: false
+  - mspid: Org2MSP
+    identities:
+      certificates:
+        - name: AdminOrg2A
+          clientPrivateKey:
+            path: crypto/org2/admin-key.pem
+          clientSignedCert:
+            path: crypto/org2/admin-cert.pem
+        - name: AdminOrg2B
+          clientPrivateKey:
+            path: crypto/org2/admin-key.pem
+          clientSignedCert:
+            path: crypto/org2/admin-cert.pem
+    connectionProfile:
+      path: connection-org2.json
+      discover: false
+  - mspid: Org3MSP
+    identities:
+      certificates:
+        - name: AdminOrg3A
+          clientPrivateKey:
+            path: crypto/org3/admin-key.pem
+          clientSignedCert:
+            path: crypto/org3/admin-cert.pem
+        - name: AdminOrg3B
+          clientPrivateKey:
+            path: crypto/org3/admin-key.pem
+          clientSignedCert:
+            path: crypto/org3/admin-cert.pem
+    connectionProfile:
+      path: connection-org3.json
+      discover: false

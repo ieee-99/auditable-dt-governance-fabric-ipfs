@@ -1,0 +1,18 @@
+test:
+  name: fabric_after_2000
+  description: After attack load 2k
+  workers:
+    type: local
+    number: 10
+  rounds:
+    - label: create_2000
+      txNumber: 2000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 200
+      workload:
+        module: workload.js
+        arguments:
+          contractId: decision-contract
+          function: Invoke

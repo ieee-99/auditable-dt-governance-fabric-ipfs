@@ -1,0 +1,9 @@
+dev-peer0.org3.example.com-decision_1-82241715367068ff8c9f8d87ab364da494bdebda6e1cc852e8dd9b2db10a98ea   Up 26 minutes           
+dev-peer0.org2.example.com-decision_1-82241715367068ff8c9f8d87ab364da494bdebda6e1cc852e8dd9b2db10a98ea   Up 26 minutes           
+dev-peer0.org1.example.com-decision_1-82241715367068ff8c9f8d87ab364da494bdebda6e1cc852e8dd9b2db10a98ea   Up 26 minutes           
+orderer1.example.com                                                                                     Up 34 minutes           0.0.0.0:7050->7050/tcp
+peer0.org3.example.com                                                                                   Up 34 minutes           0.0.0.0:9051->9051/tcp, 7051/tcp, 0.0.0.0:9445->9445/tcp
+orderer3.example.com                                                                                     Up 34 minutes           7050/tcp, 0.0.0.0:9050->9050/tcp
+peer0.org2.example.com                                                                                   Up 34 minutes           0.0.0.0:8051->8051/tcp, 7051/tcp, 0.0.0.0:9444->9444/tcp
+orderer2.example.com                                                                                     Up 34 minutes           7050/tcp, 0.0.0.0:8050->8050/tcp
+peer0.org1.example.com                                                                                   Up 34 minutes           0.0.0.0:7051->7051/tcp, 0.0.0.0:9443->9443/tcp

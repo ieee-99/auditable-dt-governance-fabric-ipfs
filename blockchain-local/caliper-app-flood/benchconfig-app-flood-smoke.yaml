@@ -1,0 +1,33 @@
+test:
+  name: app-layer-decision-flooding-smoke
+  description: Local smoke test for application-layer DT decision flooding
+  workers:
+    number: 2
+  rounds:
+    - label: unique-decision-flood-smoke
+      txNumber: 20
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 5
+      workload:
+        module: workloads/appFloodDecisionUnique.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          assetPrefix: DT_APPF_SMOKE_UNIQUE
+          dtId: DT_MALICIOUS_UNIQUE
+
+    - label: duplicate-decision-flood-smoke
+      txNumber: 20
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 5
+      workload:
+        module: workloads/appFloodDecisionDuplicate.js
+        arguments:
+          contractId: decision
+          contractFunction: SubmitDecision
+          dtId: DT_MALICIOUS_DUPLICATE
+          fixedDecisionId: DT_APPF_SMOKE_DUPLICATE_FIXED

@@ -1,0 +1,243 @@
+===== LOG FILE =====
+<LOCAL_WORKSPACE>/resultats/app-flood/final-200k-malicious-dt-flood-20260509-084225/final_200k_malicious_dt_decision_flood_20260509-084225.log
+
+===== FINAL CALIPER TABLE =====
+2026.05.09-08:53:19.848[32m info [39m [caliper] [report-builder] 	### All test results ###
+2026.05.09-08:53:19.849[32m info [39m [caliper] [report-builder] 	
++-------------------------------------+-------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name                                | Succ  | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|-------------------------------------|-------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| malicious-dt-decision-flood-250tps  | 50000 | 0    | 250.0           | 1.02            | 0.13            | 0.43            | 249.8            |
+|-------------------------------------|-------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| malicious-dt-decision-flood-500tps  | 49863 | 137  | 359.0           | 11.14           | 0.12            | 0.97            | 358.7            |
+|-------------------------------------|-------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| malicious-dt-decision-flood-750tps  | 50000 | 0    | 387.0           | 1.39            | 0.18            | 0.55            | 386.5            |
+|-------------------------------------|-------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| malicious-dt-decision-flood-1000tps | 50000 | 0    | 379.3           | 1.33            | 0.17            | 0.56            | 378.1            |
++-------------------------------------+-------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.05.09-08:53:19.870[32m info [39m [caliper] [report-builder] 	Generated report with path <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/report.html
+2026.05.09-08:53:19.870[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.05.09-08:53:19.870[32m info [39m [caliper] [worker-orchestrator] 	Sending exit message to connected workers
+2026.05.09-08:53:19.871[32m info [39m [caliper] [round-orchestrator] 	Benchmark finished in 641.718 seconds. Total rounds: 4. Successful rounds: 4. Failed rounds: 0.
+2026.05.09-08:53:19.871[32m info [39m [caliper] [caliper-engine] 	Skipping end command due to benchmark flow conditioning
+2026.05.09-08:53:19.871[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is exiting
+2026.05.09-08:53:19.871[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is exiting
+2026.05.09-08:53:19.871[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is exiting
+2026.05.09-08:53:19.871[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is exiting
+2026.05.09-08:53:19.872[32m info [39m [caliper] [cli-launch-manager] 	Benchmark successfully finished
+
+===== ERROR TYPE COUNTS =====
+No valid responses from any peers             137
+Broadcast Client                              0
+not connected                                 0
+deadline                                      0
+timeout                                       0
+SERVICE_UNAVAILABLE                           0
+MVCC                                          0
+already exists                                0
+ENDORSEMENT                                   0
+status:500                                    0
+Failed to perform submit transaction          137
+
+===== FIRST 20 ERROR EXAMPLES =====
+260:2026.05.09-08:46:40.678[31m error[39m [caliper] [connectors/v2/FabricGateway] 	Failed to perform submit transaction [SubmitDecision] using arguments [DT_FINAL_200K_MAL_FLOOD_500_20260509-084225_w1_1778330800591_3244,DT_MALICIOUS_FLOODER,rule_app_flood_unique,APP_FLOOD_ACTION,MEDIUM,{"worker":1,"ts":1778330800591,"attackType":"application_layer_decision_flooding","mode":"unique","source":"DT_MALICIOUS_FLOODER"},QmAppFloodUnique],  with error: Error: No valid responses from any peers. Errors:
+262:    at newEndorsementError (<LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/node_modules/fabric-network/lib/transaction.js:74:12)
+269:2026.05.09-08:46:40.678[31m error[39m [caliper] [connectors/v2/FabricGateway] 	Failed to perform submit transaction [SubmitDecision] using arguments [DT_FINAL_200K_MAL_FLOOD_500_20260509-084225_w0_1778330800158_3171,DT_MALICIOUS_FLOODER,rule_app_flood_unique,APP_FLOOD_ACTION,MEDIUM,{"worker":0,"ts":1778330800158,"attackType":"application_layer_decision_flooding","mode":"unique","source":"DT_MALICIOUS_FLOODER"},QmAppFloodUnique],  with error: Error: No valid responses from any peers. Errors:
+271:    at newEndorsementError (<LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/node_modules/fabric-network/lib/transaction.js:74:12)
+278:2026.05.09-08:46:40.686[31m error[39m [caliper] [connectors/v2/FabricGateway] 	Failed to perform submit transaction [SubmitDecision] using arguments [DT_FINAL_200K_MAL_FLOOD_500_20260509-084225_w1_1778330800595_3245,DT_MALICIOUS_FLOODER,rule_app_flood_unique,APP_FLOOD_ACTION,MEDIUM,{"worker":1,"ts":1778330800595,"attackType":"application_layer_decision_flooding","mode":"unique","source":"DT_MALICIOUS_FLOODER"},QmAppFloodUnique],  with error: Error: No valid responses from any peers. Errors:
+280:    at newEndorsementError (<LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/node_modules/fabric-network/lib/transaction.js:74:12)
+287:2026.05.09-08:46:40.686[31m error[39m [caliper] [connectors/v2/FabricGateway] 	Failed to perform submit transaction [SubmitDecision] using arguments [DT_FINAL_200K_MAL_FLOOD_500_20260509-084225_w0_1778330800096_3159,DT_MALICIOUS_FLOODER,rule_app_flood_unique,APP_FLOOD_ACTION,MEDIUM,{"worker":0,"ts":1778330800096,"attackType":"application_layer_decision_flooding","mode":"unique","source":"DT_MALICIOUS_FLOODER"},QmAppFloodUnique],  with error: Error: No valid responses from any peers. Errors:
+289:    at newEndorsementError (<LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/node_modules/fabric-network/lib/transaction.js:74:12)
+296:2026.05.09-08:46:40.686[31m error[39m [caliper] [connectors/v2/FabricGateway] 	Failed to perform submit transaction [SubmitDecision] using arguments [DT_FINAL_200K_MAL_FLOOD_500_20260509-084225_w2_1778330800593_3279,DT_MALICIOUS_FLOODER,rule_app_flood_unique,APP_FLOOD_ACTION,MEDIUM,{"worker":2,"ts":1778330800593,"attackType":"application_layer_decision_flooding","mode":"unique","source":"DT_MALICIOUS_FLOODER"},QmAppFloodUnique],  with error: Error: No valid responses from any peers. Errors:
+298:    at newEndorsementError (<LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/node_modules/fabric-network/lib/transaction.js:74:12)
+305:2026.05.09-08:46:40.688[31m error[39m [caliper] [connectors/v2/FabricGateway] 	Failed to perform submit transaction [SubmitDecision] using arguments [DT_FINAL_200K_MAL_FLOOD_500_20260509-084225_w3_1778330800590_3240,DT_MALICIOUS_FLOODER,rule_app_flood_unique,APP_FLOOD_ACTION,MEDIUM,{"worker":3,"ts":1778330800590,"attackType":"application_layer_decision_flooding","mode":"unique","source":"DT_MALICIOUS_FLOODER"},QmAppFloodUnique],  with error: Error: No valid responses from any peers. Errors:
+307:    at newEndorsementError (<LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/node_modules/fabric-network/lib/transaction.js:74:12)
+314:2026.05.09-08:46:40.727[31m error[39m [caliper] [connectors/v2/FabricGateway] 	Failed to perform submit transaction [SubmitDecision] using arguments [DT_FINAL_200K_MAL_FLOOD_500_20260509-084225_w3_1778330800595_3241,DT_MALICIOUS_FLOODER,rule_app_flood_unique,APP_FLOOD_ACTION,MEDIUM,{"worker":3,"ts":1778330800595,"attackType":"application_layer_decision_flooding","mode":"unique","source":"DT_MALICIOUS_FLOODER"},QmAppFloodUnique],  with error: Error: No valid responses from any peers. Errors:
+316:    at newEndorsementError (<LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/node_modules/fabric-network/lib/transaction.js:74:12)
+323:2026.05.09-08:46:40.727[31m error[39m [caliper] [connectors/v2/FabricGateway] 	Failed to perform submit transaction [SubmitDecision] using arguments [DT_FINAL_200K_MAL_FLOOD_500_20260509-084225_w2_1778330800562_3274,DT_MALICIOUS_FLOODER,rule_app_flood_unique,APP_FLOOD_ACTION,MEDIUM,{"worker":2,"ts":1778330800562,"attackType":"application_layer_decision_flooding","mode":"unique","source":"DT_MALICIOUS_FLOODER"},QmAppFloodUnique],  with error: Error: No valid responses from any peers. Errors:
+325:    at newEndorsementError (<LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/node_modules/fabric-network/lib/transaction.js:74:12)
+332:2026.05.09-08:46:40.728[31m error[39m [caliper] [connectors/v2/FabricGateway] 	Failed to perform submit transaction [SubmitDecision] using arguments [DT_FINAL_200K_MAL_FLOOD_500_20260509-084225_w0_1778330800434_3209,DT_MALICIOUS_FLOODER,rule_app_flood_unique,APP_FLOOD_ACTION,MEDIUM,{"worker":0,"ts":1778330800434,"attackType":"application_layer_decision_flooding","mode":"unique","source":"DT_MALICIOUS_FLOODER"},QmAppFloodUnique],  with error: Error: No valid responses from any peers. Errors:
+334:    at newEndorsementError (<LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/node_modules/fabric-network/lib/transaction.js:74:12)
+341:2026.05.09-08:46:40.728[31m error[39m [caliper] [connectors/v2/FabricGateway] 	Failed to perform submit transaction [SubmitDecision] using arguments [DT_FINAL_200K_MAL_FLOOD_500_20260509-084225_w1_1778330800565_3240,DT_MALICIOUS_FLOODER,rule_app_flood_unique,APP_FLOOD_ACTION,MEDIUM,{"worker":1,"ts":1778330800565,"attackType":"application_layer_decision_flooding","mode":"unique","source":"DT_MALICIOUS_FLOODER"},QmAppFloodUnique],  with error: Error: No valid responses from any peers. Errors:
+343:    at newEndorsementError (<LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/node_modules/fabric-network/lib/transaction.js:74:12)
+
+===== WORKER CONFIGS FOUND =====
+--- <LOCAL_WORKSPACE>/benchmarks/after-attack/bench_after_2000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/after-attack/bench_after_10000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/after-attack/bench_after_1000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/after-attack/bench_after_5000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/after-attack/bench_after_20000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/after-attack/bench_after_50000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/baseline/bench_baseline_50000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/baseline/bench_baseline_20000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/baseline/bench_baseline_5000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/baseline/bench_baseline_1000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/baseline/bench_baseline_10000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/baseline/bench_baseline_2000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/under-attack/bench_under_attack_1000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/under-attack/bench_under_attack_50000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/under-attack/bench_under_attack_20000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/under-attack/bench_under_attack_2000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/under-attack/bench_under_attack_5000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/benchmarks/under-attack/bench_under_attack_10000.yaml
+4:  workers:
+5-    type: local
+6-    number: 10
+7-  rounds:
+--- <LOCAL_WORKSPACE>/caliper-workspace/benchconfig-50k-w5.yaml
+4:  workers:
+5-    number: 5
+6-  rounds:
+7-    - label: 50k-500tps
+--- <LOCAL_WORKSPACE>/caliper-workspace/benchconfig-50k-w4.yaml
+4:  workers:
+5-    number: 4
+6-  rounds:
+7-    - label: 50k-500tps
+--- <LOCAL_WORKSPACE>/caliper-workspace/benchconfig-50k-w8.yaml
+4:  workers:
+5-    number: 8
+6-  rounds:
+7-    - label: 50k-500tps
+--- <LOCAL_WORKSPACE>/caliper-workspace/benchconfig-50k-w20.yaml
+57:  workers:
+58-    number: 20
+--- <LOCAL_WORKSPACE>/caliper-workspace/benchconfig-50k-w6.yaml
+4:  workers:
+5-    number: 6
+6-  rounds:
+7-    - label: 50k-500tps
+--- <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/benchconfig-malicious-dt-decision-flood-4rates.yaml
+4:  workers:
+5-    number: 5
+6-  rounds:
+7-    - label: malicious-dt-decision-flood-250tps
+--- <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/benchconfig-app-flood-local-50tps.yaml
+4:  workers:
+5-    number: 5
+6-  rounds:
+7-    - label: baseline-normal-decisions-50tps
+--- <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/benchconfig-valid-malicious-dt-flood-500tps.yaml
+4:  workers:
+5-    number: 4
+6-  rounds:
+7-    - label: malicious-dt-decision-flood-500tps
+--- <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/benchconfig-app-flood-smoke.yaml
+4:  workers:
+5-    number: 2
+6-  rounds:
+7-    - label: unique-decision-flood-smoke
+--- <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/benchconfig-final-200k-malicious-dt-flood.yaml
+4:  workers:
+5-    number: 4
+6-  rounds:
+7-    - label: malicious-dt-decision-flood-250tps
+--- <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/benchconfig-valid-malicious-dt-flood-750tps.yaml
+4:  workers:
+5-    number: 4
+6-  rounds:
+7-    - label: malicious-dt-decision-flood-750tps
+--- <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/benchconfig-valid-malicious-dt-flood-250tps.yaml
+4:  workers:
+5-    number: 4
+6-  rounds:
+7-    - label: malicious-dt-decision-flood-250tps
+--- <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/benchconfig-app-flood-highrate.yaml
+4:  workers:
+5-    number: 10
+6-  rounds:
+7-    - label: baseline-normal-decisions-250tps
+--- <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/benchconfig-single-tx-diagnostic.yaml
+4:  workers:
+5-    number: 1
+6-  rounds:
+7-    - label: single-submitdecision
+--- <LOCAL_WORKSPACE>/blockchain-local/caliper-app-flood/benchconfig-valid-malicious-dt-flood-1000tps.yaml
+4:  workers:
+5-    number: 4
+6-  rounds:
+7-    - label: malicious-dt-decision-flood-1000tps
+
+===== FABRIC CONTAINERS =====
+dev-peer0.org1.example.com-decision_1-82241715367068ff8c9f8d87ab364da494bdebda6e1cc852e8dd9b2db10a98ea   Up 51 minutes           
+orderer1.example.com                                                                                     Up 9 hours              0.0.0.0:7050->7050/tcp
+peer0.org3.example.com                                                                                   Up 9 hours              0.0.0.0:9051->9051/tcp, 7051/tcp, 0.0.0.0:9445->9445/tcp
+peer0.org2.example.com                                                                                   Up 9 hours              0.0.0.0:8051->8051/tcp, 7051/tcp, 0.0.0.0:9444->9444/tcp
+orderer2.example.com                                                                                     Up 9 hours              7050/tcp, 0.0.0.0:8050->8050/tcp
+orderer3.example.com                                                                                     Up 9 hours              7050/tcp, 0.0.0.0:9050->9050/tcp
+peer0.org1.example.com                                                                                   Up 9 hours              0.0.0.0:7051->7051/tcp, 0.0.0.0:9443->9443/tcp
+
+===== PEER0.ORG1 ERRORS AROUND FAILURE WINDOW =====
+
+===== ORDERER1 ERRORS AROUND FAILURE WINDOW =====
+
+SUMMARY=<LOCAL_WORKSPACE>/resultats/app-flood/final-200k-malicious-dt-flood-20260509-084225/compact-diagnostic/summary.txt

@@ -1,0 +1,260 @@
+{
+  "timestamp": 1771803711.6460464,
+  "nodes": [
+    {
+      "name": "vm-ipfs-1",
+      "ip": "<PRIVATE_IP>",
+      "tests": [
+        {
+          "file_size": "1KB",
+          "bytes": 1024,
+          "cid": "QmXbhdvJnxCajNrrw1ghK4WetdPXqxsk5fTbR7w6f9Wrz5",
+          "store_time_s": 0.757,
+          "store_rate_kbs": 1.32,
+          "retrieve_time_s": 0.31,
+          "retrieve_rate_kbs": 3.23
+        },
+        {
+          "file_size": "10KB",
+          "bytes": 10240,
+          "cid": "QmeH9t8Mk8brF2hjXhSj264xxNVKrdjZjLURBTaVSessin",
+          "store_time_s": 0.339,
+          "store_rate_kbs": 29.47,
+          "retrieve_time_s": 0.294,
+          "retrieve_rate_kbs": 34.03
+        },
+        {
+          "file_size": "100KB",
+          "bytes": 102400,
+          "cid": "QmeFKcayDHLU1Hix4gQMJfHRhTHbepxbKpymFVF36oJ2P6",
+          "store_time_s": 0.346,
+          "store_rate_kbs": 288.86,
+          "retrieve_time_s": 0.297,
+          "retrieve_rate_kbs": 336.29
+        },
+        {
+          "file_size": "1MB",
+          "bytes": 1048576,
+          "cid": "QmcFktqhMsnjiBeaHY7DwFxwhmTjSKFtqDjxXCaaLTRgZz",
+          "store_time_s": 0.34,
+          "store_rate_kbs": 3009.42,
+          "retrieve_time_s": 0.307,
+          "retrieve_rate_kbs": 3330.78
+        },
+        {
+          "file_size": "10MB",
+          "bytes": 10485760,
+          "cid": "QmYNTmjv5DsWzmpauxr5WfzZM3AC8hujEzyngGahP6pBzR",
+          "store_time_s": 0.462,
+          "store_rate_kbs": 22148.84,
+          "retrieve_time_s": 0.368,
+          "retrieve_rate_kbs": 27792.29
+        }
+      ]
+    },
+    {
+      "name": "vm-ipfs-2",
+      "ip": "<PRIVATE_IP>",
+      "tests": [
+        {
+          "file_size": "1KB",
+          "bytes": 1024,
+          "cid": "QmP498G6cLaszMtDFjJ5j57PrAze9eMBCAEHonMMLij1hL",
+          "store_time_s": 0.787,
+          "store_rate_kbs": 1.27,
+          "retrieve_time_s": 0.3,
+          "retrieve_rate_kbs": 3.34
+        },
+        {
+          "file_size": "10KB",
+          "bytes": 10240,
+          "cid": "QmSvaBMpec3hNiK9GvgUvffJpb48Cxm8qvSYMaKcFVJwXh",
+          "store_time_s": 0.333,
+          "store_rate_kbs": 30.0,
+          "retrieve_time_s": 0.284,
+          "retrieve_rate_kbs": 35.19
+        },
+        {
+          "file_size": "100KB",
+          "bytes": 102400,
+          "cid": "QmVif26jZPYxjCsop92A2Kr7TrJzEWy6kPQ5AGA65sacZg",
+          "store_time_s": 0.334,
+          "store_rate_kbs": 299.33,
+          "retrieve_time_s": 0.334,
+          "retrieve_rate_kbs": 299.27
+        },
+        {
+          "file_size": "1MB",
+          "bytes": 1048576,
+          "cid": "QmeahS1jGpVL4eqhu77f275RB1W2kraiqGFZ5bkZsX92no",
+          "store_time_s": 0.338,
+          "store_rate_kbs": 3028.33,
+          "retrieve_time_s": 0.303,
+          "retrieve_rate_kbs": 3381.91
+        },
+        {
+          "file_size": "10MB",
+          "bytes": 10485760,
+          "cid": "QmYZERDzPqnTgXamnnsjRsQ2iPsoFoRP7xfBPZ2kCKVQ2D",
+          "store_time_s": 0.457,
+          "store_rate_kbs": 22429.97,
+          "retrieve_time_s": 0.346,
+          "retrieve_rate_kbs": 29567.2
+        }
+      ]
+    },
+    {
+      "name": "vm-ipfs-3",
+      "ip": "<PRIVATE_IP>",
+      "tests": [
+        {
+          "file_size": "1KB",
+          "bytes": 1024,
+          "cid": "QmXtCMX9XzciSkpfNBaCiLHh5JsnJ15rSqnkdSRwkhhosL",
+          "store_time_s": 0.739,
+          "store_rate_kbs": 1.35,
+          "retrieve_time_s": 0.306,
+          "retrieve_rate_kbs": 3.26
+        },
+        {
+          "file_size": "10KB",
+          "bytes": 10240,
+          "cid": "QmWqjM25ZPbxPjD7PxP3o9gBdQevQseZaTrbR7TbHvyFfE",
+          "store_time_s": 0.34,
+          "store_rate_kbs": 29.45,
+          "retrieve_time_s": 0.311,
+          "retrieve_rate_kbs": 32.14
+        },
+        {
+          "file_size": "100KB",
+          "bytes": 102400,
+          "cid": "QmZD5KY2Uf1iswDV5P8U2fntCXFqR4VKTUDC5yo1v95DHg",
+          "store_time_s": 0.351,
+          "store_rate_kbs": 284.58,
+          "retrieve_time_s": 0.303,
+          "retrieve_rate_kbs": 330.27
+        },
+        {
+          "file_size": "1MB",
+          "bytes": 1048576,
+          "cid": "QmQpDTrkXaxVRbfpWPPXz3FZnmhcMz1YGWkv7yZT5CCVM5",
+          "store_time_s": 0.357,
+          "store_rate_kbs": 2865.35,
+          "retrieve_time_s": 0.323,
+          "retrieve_rate_kbs": 3173.47
+        },
+        {
+          "file_size": "10MB",
+          "bytes": 10485760,
+          "cid": "QmcshekdL3cfL47yuHscfVw18G1fNMriaHWcGiDdBCmMXZ",
+          "store_time_s": 0.446,
+          "store_rate_kbs": 22934.52,
+          "retrieve_time_s": 0.327,
+          "retrieve_rate_kbs": 31297.51
+        }
+      ]
+    },
+    {
+      "name": "vm-ipfs-4",
+      "ip": "<PRIVATE_IP>",
+      "tests": [
+        {
+          "file_size": "1KB",
+          "bytes": 1024,
+          "cid": "QmNY8wYxxDhpNxWrZB1i2E4oHwHdpPeaAyh52z5Ex8icgV",
+          "store_time_s": 0.807,
+          "store_rate_kbs": 1.24,
+          "retrieve_time_s": 0.327,
+          "retrieve_rate_kbs": 3.06
+        },
+        {
+          "file_size": "10KB",
+          "bytes": 10240,
+          "cid": "QmT3Xj5esLtznVG5FrpK49Ha3cvFi2KN5GCotCEJWEAeuH",
+          "store_time_s": 0.346,
+          "store_rate_kbs": 28.9,
+          "retrieve_time_s": 0.294,
+          "retrieve_rate_kbs": 34.07
+        },
+        {
+          "file_size": "100KB",
+          "bytes": 102400,
+          "cid": "QmQqqSQ54zangFR9duQ9qAMyb1yyjYi2kK4QtUQPU65w3G",
+          "store_time_s": 0.34,
+          "store_rate_kbs": 294.21,
+          "retrieve_time_s": 0.339,
+          "retrieve_rate_kbs": 295.23
+        },
+        {
+          "file_size": "1MB",
+          "bytes": 1048576,
+          "cid": "QmTLK3d9FrgH5vtGmFuJvfFJJkaWkUgDsVo4pvJ8cRWYWG",
+          "store_time_s": 0.376,
+          "store_rate_kbs": 2719.97,
+          "retrieve_time_s": 0.328,
+          "retrieve_rate_kbs": 3122.03
+        },
+        {
+          "file_size": "10MB",
+          "bytes": 10485760,
+          "cid": "QmbZASf1onJqeaQgK4i3qf9ytk1NzwpbQPa77Xg8XfvDcP",
+          "store_time_s": 0.473,
+          "store_rate_kbs": 21650.79,
+          "retrieve_time_s": 0.356,
+          "retrieve_rate_kbs": 28771.26
+        }
+      ]
+    },
+    {
+      "name": "vm-ipfs-5",
+      "ip": "<PRIVATE_IP>",
+      "tests": [
+        {
+          "file_size": "1KB",
+          "bytes": 1024,
+          "cid": "Qmd9c3xsfgnZeGFnXWJrTwqZN2wxQJtiJncfG2esbHu31z",
+          "store_time_s": 0.759,
+          "store_rate_kbs": 1.32,
+          "retrieve_time_s": 0.31,
+          "retrieve_rate_kbs": 3.22
+        },
+        {
+          "file_size": "10KB",
+          "bytes": 10240,
+          "cid": "QmNmJJKsiiyYi4Sb7nYCJ3wm3N8s5q5R3T5MRnWCfbfoKG",
+          "store_time_s": 0.376,
+          "store_rate_kbs": 26.63,
+          "retrieve_time_s": 0.318,
+          "retrieve_rate_kbs": 31.42
+        },
+        {
+          "file_size": "100KB",
+          "bytes": 102400,
+          "cid": "QmT6KAGDjXe6wiG8LXs5zfPfffasC6c2391czNWTSZrYA6",
+          "store_time_s": 0.346,
+          "store_rate_kbs": 289.2,
+          "retrieve_time_s": 0.289,
+          "retrieve_rate_kbs": 345.54
+        },
+        {
+          "file_size": "1MB",
+          "bytes": 1048576,
+          "cid": "QmSbKfQQoQjo4VpP5trYRJfNpH94VuqbvfbsEouBT5EKhZ",
+          "store_time_s": 0.341,
+          "store_rate_kbs": 2999.17,
+          "retrieve_time_s": 0.323,
+          "retrieve_rate_kbs": 3172.24
+        },
+        {
+          "file_size": "10MB",
+          "bytes": 10485760,
+          "cid": "QmcKhn6u95n796EidLo8FFbnuebFnyS7aF79zTrk7unb37",
+          "store_time_s": 0.459,
+          "store_rate_kbs": 22302.1,
+          "retrieve_time_s": 0.438,
+          "retrieve_rate_kbs": 23361.5
+        }
+      ]
+    }
+  ]
+}

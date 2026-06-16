@@ -1,0 +1,58 @@
+{
+  "source": "<EXTERNAL_DATASET>/DNN-EdgeIIoT-dataset.csv",
+  "rows_seen": 2219201,
+  "rows_kept_binary": 1953620,
+  "rows_kept_ddos4": 1953620,
+  "rows_ignored_other_attacks": 265581,
+  "rows_binary_ddos": 337977,
+  "rows_binary_normal": 1615643,
+  "attack_type_counts": {
+    "Normal": 1615643,
+    "SQL_injection": 51203,
+    "DDoS_HTTP": 49911,
+    "Uploading": 37634,
+    "DDoS_TCP": 50062,
+    "Ransomware": 10925,
+    "MITM": 1214,
+    "Password": 50153,
+    "Vulnerability_scanner": 50110,
+    "Backdoor": 24862,
+    "Port_Scanning": 22564,
+    "DDoS_UDP": 121568,
+    "XSS": 15915,
+    "Fingerprinting": 1001,
+    "DDoS_ICMP": 116436
+  },
+  "binary_split_counts": {
+    "train": {
+      "0": 1292515,
+      "1": 270382
+    },
+    "test": {
+      "0": 323128,
+      "1": 67595
+    }
+  },
+  "ddos4_split_counts": {
+    "train": {
+      "0.0": 1563137
+    },
+    "test": {
+      "0.0": 390483
+    }
+  },
+  "ddos4_test_target_counts": {
+    "Normal": 323128,
+    "DDoS_HTTP": 9982,
+    "DDoS_TCP": 10012,
+    "DDoS_UDP": 24313,
+    "DDoS_ICMP": 23287
+  },
+  "ddos4_test_written_counts": {
+    "Normal": 323000,
+    "DDoS_HTTP": 9952,
+    "DDoS_TCP": 10012,
+    "DDoS_UDP": 24313,
+    "DDoS_ICMP": 23206
+  }
+}
